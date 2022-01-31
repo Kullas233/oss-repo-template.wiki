@@ -1,7 +1,2 @@
-The problem area that your software is researching or a technology or technologies that you might want to explore.
+I plan to do a project on the topic of game development. I have always been very interested in creating games and thought this would be a good opportunity to attempt this. While searching I have found a couple of open-source sports and fighting games that would be awesome to add my own characters or moves or special abilities. If I decide fighting game I would look more into the Universal Fighting Engine (or UFE) which is a Unity toolkit for developing fighting games using a variety of custom easy-to-use Unity editors. I have also seen some open-source sports games on sites such as SourceForge and began sifting through to see if one would be more interesting than others to implement my own ideas. My end goal for this project is to have created a game that feels like it is my own and is enjoyable to play.
 
-Existing Software that addresses similar problems and how yours will be different or better; or examples of projects in your area of interest. Check out LinksforPossibleProjects.md in the resources area to get ideas of both.
-
-Potential technologies you will use in your project; or any ideas about how where your technology might fit.
-
-The end product or goal.
