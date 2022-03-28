@@ -1,3 +1,10 @@
+## 3/28/22
+Base application running on system with correct setup guidlines  
+Begin working on necessary features  
+
+## 3/21/22
+Begin working on setting up base application  
+
 ## 3/14/22
 Week off for spring break  
 
