@@ -1,3 +1,8 @@
+## 4/11/22
+Added more functions to receive all needed data from the Fitbit API
+Implemented a dashboard model to appear when the new dashboard button is clicked
+Added the capability to name dashboards and added error checks to ensure this works
+
 ## 4/4/22
 ### Lab 10 Checkpoint 0
 With respect to the color.js and faker.js files being corrupted, that is obviously the wrong thing to do on the maintainer's part. However, under the current rules of open-source, they have a complete right to do this. It is never moral to intentionally ruin a program but this is why open-source programs have the ability to require reviewers before any changes are made. In the case where the maintainer simply removed the repo, as long as the code is all legally theirs, they are allowed to do whatever they want with it. Other users are then able to recreate basically the same thing and usually make it better. Although what the maintainer did will stall users in the short term it may lead them to create a program better suited for their needs.
